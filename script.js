@@ -48,11 +48,7 @@
     document.querySelector(".comments").scrollIntoView({ behavior: "smooth", block: "start" });
   });
   document.getElementById("share-button").addEventListener("click", () => deny("Share this discussion"));
-  document.querySelectorAll(".attachment-open").forEach(button => {
-    button.addEventListener("click", () => deny("Open attached material"));
-  });
-
-  // Reply branches stay closed until the explicit replies control is opened.
+  // Attachment cards are real external links; they open in a new tab.\n\n  // Reply branches stay closed until the explicit replies control is opened.
   document.querySelectorAll("[data-toggle-replies]").forEach(button => {
     button.addEventListener("click", () => {
       const list = button.nextElementSibling;

@@ -162,3 +162,17 @@ body.restricted .restricted-screen { display:grid; }
   .header-right { gap:7px; }
   .community-line { font-size:10px; }
 }
+
+/* Attachment links navigate to their corresponding ARG websites. */
+a.external {
+  display: grid;
+  place-items: center;
+  min-width: 28px;
+  min-height: 32px;
+  text-decoration: none;
+  border-radius: 5px;
+}
+a.external:hover {
+  background: #303746;
+  color: #e5e9f4;
+}
